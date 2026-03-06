@@ -103,8 +103,7 @@ namespace EmployeeManagement.Test.Department
             // Assert
             result.IsValid.Should().BeFalse();
             result.Errors[0].PropertyName.Should().Be("Id");
-            result.Errors[0].ErrorMessage.Should()
-                .Be("Department cannot be deleted because it has employees1.");
+            result.Errors[0].ErrorMessage.Should().Be("Department cannot be deleted because it has employees.");
         }
     }
 }

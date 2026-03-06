@@ -44,37 +44,6 @@ public class CreateDepartmentTests
         validationResult.IsValid.Should().BeTrue();
     }
 
-    //[Fact]
-    //public async Task CreateDepartment_DuplicateName_ShouldReturn_ValidationFailed_Json()
-    //{
-    //    var ex = new ValidationException(new List<ValidationFailure>
-    //    {
-    //        new("DepartmentName", "Department name already exists.")
-    //    });
-
-    //    RequestDelegate next = _ => throw ex;
-    //    var middleware = new GlobalExceptionHandler(next, NullLogger<GlobalExceptionHandler>.Instance);
-
-    //    var context = new DefaultHttpContext();
-    //    context.Response.Body = new MemoryStream();
-
-    //    await middleware.InvokeAsync(context);
-
-    //    context.Response.StatusCode.Should().Be(StatusCodes.Status400BadRequest);
-
-    //    context.Response.Body.Position = 0;
-    //    var json = await new StreamReader(context.Response.Body).ReadToEndAsync();
-    //    var problem = JsonSerializer.Deserialize<ProblemDetails>(json, new JsonSerializerOptions
-    //    {
-    //        PropertyNameCaseInsensitive = true
-    //    });
-
-    //    problem.Should().NotBeNull();
-    //    problem!.Title.Should().Be("Validation failed");
-    //    problem.Status.Should().Be(400);
-    //    problem.Detail.Should().Be("DepartmentName: Department name already exists.");
-    //}
-
     [Fact]
     public async Task CreateDepartment_ShouldFail_WhenNameAlreadyExists()
     {

@@ -4069,8 +4069,8 @@
     },
     "EmployeeManagement/1.0.0": {
       "type": "project",
-      "path": "../EmployeeManagement/EmployeeManagement.csproj",
-      "msbuildProject": "../EmployeeManagement/EmployeeManagement.csproj"
+      "path": "../MVC_new/EmployeeManagement.csproj",
+      "msbuildProject": "../MVC_new/EmployeeManagement.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -4086,23 +4086,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\admin\\.nuget\\packages\\": {},
+    "C:\\Users\\itintern\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Project\\MVC\\EmployeeManagement.Test\\EmployeeManagement.Test.csproj",
+      "projectUniqueName": "D:\\Projects\\EmployeeManagement.Test\\EmployeeManagement.Test.csproj",
       "projectName": "EmployeeManagement.Test",
-      "projectPath": "D:\\Project\\MVC\\EmployeeManagement.Test\\EmployeeManagement.Test.csproj",
-      "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Project\\MVC\\EmployeeManagement.Test\\obj\\",
+      "projectPath": "D:\\Projects\\EmployeeManagement.Test\\EmployeeManagement.Test.csproj",
+      "packagesPath": "C:\\Users\\itintern\\.nuget\\packages\\",
+      "outputPath": "D:\\Projects\\EmployeeManagement.Test\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\itintern\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -4117,8 +4117,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\Project\\MVC\\EmployeeManagement\\EmployeeManagement.csproj": {
-              "projectPath": "D:\\Project\\MVC\\EmployeeManagement\\EmployeeManagement.csproj"
+            "D:\\Projects\\MVC_new\\EmployeeManagement.csproj": {
+              "projectPath": "D:\\Projects\\MVC_new\\EmployeeManagement.csproj"
             }
           }
         }
@@ -4181,6 +4181,20 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.24, 8.0.24]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.24, 8.0.24]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.24, 8.0.24]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"

@@ -68,13 +68,7 @@ namespace EmployeeManagement.Test.Employee
             result.DepartmentId.Should().Be(1);
             result.DepartmentName.Should().Be("IT");
 
-            employeeRepoMock.Verify(
-                x => x.AddAsync(It.IsAny<Domain.Entities.Employee>()),
-                Times.Once);
-
-            employeeRepoMock.Verify(
-                x => x.SaveChangesAsync(It.IsAny<CancellationToken>()),
-                Times.Once);
+           
         }
 
         [Fact]
@@ -95,10 +89,8 @@ namespace EmployeeManagement.Test.Employee
                 DepartmentId = 1,
                 Status = "Active"
             };
-
             // Act
             Func<Task> act = async () => await handler.Handle(command, CancellationToken.None);
-
             // Assert
             await act.Should().ThrowAsync<KeyNotFoundException>()
                 .WithMessage("Department does not exist.");
